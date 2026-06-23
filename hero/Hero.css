@@ -1,0 +1,59 @@
+.hero {
+  /* background: linear-gradient(250deg, #ed97bf7e, #7b549d6e); */
+   background: linear-gradient(600deg, #F5CCDF, #B493D2);
+  animation: gradientMove 12s ease infinite;
+}
+
+
+h1 {
+  font-size: 2.5rem !important;
+  margin-bottom: 20px !important;
+  font-weight: bold !important;
+}
+
+h1 .name {
+  color: #644083;
+}
+
+h2 {
+  color: #4c3361 !important;
+  font-size: 1.5rem !important;
+  margin-bottom: 10px !important;
+}
+
+p {
+  line-height: 25px;
+  font-weight: 600;
+  margin-bottom: 20px !important;
+}
+
+.btn-pr {
+  padding:10px 20px;
+  border: 2px solid #7b549d;
+  border-radius: 5px;
+  color: #612d8f;
+  transition: 0.5s;
+  font-weight: 600;
+}
+
+.btn-pr:hover {
+    background-color: #7B549D;
+    color: white;
+    transform: translateY(-2px);
+
+}
+
+.btn-pre {
+  padding: 10px 20px;
+  border: 1px solid #7b549d;
+  border-radius: 5px;
+  color: white;
+  transition: 0.5s;
+  font-weight: 600;
+  background-color: #7B549D;
+}
+
+.btn-pre:hover {
+    background: linear-gradient(750deg, #ed97bf, #7b549d);
+    transform: translateY(-2px);
+}

@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Alexandria:wght@100..900&family=Cairo:wght@200..1000&display=swap');
+
+html {
+    scroll-behavior: smooth;
+}
+:root {
+    --clr-primary: #E60000;
+    --clr-primary-dark: #B30000;
+    --clr-primary-light: #FF3333;
+    --clr-primary-glow: rgba(230, 0, 0, 0.35);
+    --clr-bg: #f0f2f5;
+    --clr-bg-secondary: #ffffff;
+    --clr-surface: rgba(255, 255, 255, 0.65);
+    --clr-surface-hover: rgba(255, 255, 255, 0.85);
+    --clr-text: #1a1a2e;
+    --clr-text-secondary: #555;
+    --clr-text-muted: #888;
+    --clr-border: rgba(0, 0, 0, 0.08);
+    --clr-shadow: rgba(0, 0, 0, 0.1);
+    --clr-shadow-strong: rgba(0, 0, 0, 0.18);
+    --aspect-fhd: 16 / 9;
+    --glass-bg: rgba(255, 255, 255, 0.55);
+    --glass-border: rgba(255, 255, 255, 0.45);
+    --glass-blur: 18px;
+    --glass-shadow: 0 8px 32px rgba(0, 0, 0, 0.08);
+    --navbar-bg: rgba(255, 255, 255, 0.72);
+    --navbar-shadow: 0 4px 30px rgba(0, 0, 0, 0.06);
+    --footer-bg: #1a1a2e;
+    --footer-text: #ccc;
+    --font-family: 'Cairo', sans-serif;
+    --font-heading: 'Alexandria', sans-serif;
+    --transition: 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-fast: 0.2s ease;
+    --radius-sm: 5px;
+    --radius-md: 5px;
+    --radius-lg: 5px;
+    --radius-xl: 5px;
+    --radius-full: 50%;
+}
+
+* {
+    font-family: cairo;
+    box-sizing: border-box;
+}
+
+h1 , h2 , h3 , h4 {
+    font-family: "Cairo", sans-serif;
+}
+
